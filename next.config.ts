@@ -4,7 +4,7 @@ const isProd = process.env.NODE_ENV === 'production';
 
 const nextConfig: NextConfig = {
   output: 'export',
-  basePath: isProd ? '/next-sample' : '',
+  basePath: isProd ? '/linear-launch-clone' : '',
   images: {
     unoptimized: true,
   },

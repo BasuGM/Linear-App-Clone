@@ -64,7 +64,7 @@ Featuring a fully modular codebase with comprehensive JSDoc documentation, each 
 ## 📁 Project Structure
 
 ```
-next-sample/
+linear-launch-clone/
 ├── app/
 │   ├── layout.tsx                    # Root layout with metadata
 │   ├── page.tsx                      # Home page
@@ -179,7 +179,7 @@ next-sample/
 1. Clone the repository
 ```bash
 git clone <repository-url>
-cd next-sample
+cd linear-launch-clone
 ```
 
 2. Install dependencies
